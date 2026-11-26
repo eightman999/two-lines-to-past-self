@@ -3,9 +3,9 @@ from pathlib import Path
 
 TEXT = (
     "Do not press deploy at 6 p.m. on the Friday before the long weekend, "
-    "no matter how green the dashboard looks.\n"
-    "That one click turned a quiet weekend into a war room, and taught me "
-    "that green lights lie most politely right before holidays."
+    "no matter how green the dashboard looks. That one click turned a quiet "
+    "weekend into a war room, and taught me that green lights lie most "
+    "politely right before holidays."
 )
 
 
