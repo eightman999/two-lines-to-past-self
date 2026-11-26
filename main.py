@@ -2,10 +2,10 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Do not press deploy at 6 p.m. on the Friday before the long weekend, "
-    "no matter how green the dashboard looks. That one click turned a quiet "
-    "weekend into a war room, and taught me that green lights lie most "
-    "politely right before holidays."
+    "When the senior engineer goes quiet in the review, do not fill the silence "
+    "by approving your own pull request.\n"
+    "His pause was the last free warning I ever got; everything after it arrived "
+    "as an invoice in production incidents."
 )
 
 
